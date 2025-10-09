@@ -28,10 +28,10 @@
 - Include exact file paths in descriptions
 
 ## Phase 3.1: Project Setup
-- [ ] T001 Create backend directory structure and C# solution file backend/ConstraintSolver.sln
-- [ ] T002 Initialize ConstraintSolver.McpServer project with MCP C# SDK and Google.OrTools NuGet packages in backend/src/ConstraintSolver.McpServer/ConstraintSolver.McpServer.csproj
-- [ ] T003 [P] Create test projects ConstraintSolver.Tests and ConstraintSolver.IntegrationTests in backend/tests/
-- [ ] T004 [P] Configure EditorConfig and Directory.Build.props for C# formatting standards in backend/
+- [x] T001 Create backend directory structure and C# solution file backend/ConstraintSolver.sln
+- [x] T002 Initialize ConstraintSolver.McpServer project with MCP C# SDK and Google.OrTools NuGet packages in backend/src/ConstraintSolver.McpServer/ConstraintSolver.McpServer.csproj
+- [x] T003 [P] Create test projects ConstraintSolver.Tests and ConstraintSolver.IntegrationTests in backend/tests/
+- [x] T004 [P] Configure EditorConfig and Directory.Build.props for C# formatting standards in backend/
 
 ## Phase 3.2: Tests First (TDD) ⚠️ MUST COMPLETE BEFORE 3.3
 **CRITICAL: These tests MUST be written and MUST FAIL before ANY implementation**
