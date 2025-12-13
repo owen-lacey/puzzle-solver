@@ -79,22 +79,22 @@
 ## Phase 3.4: Integration & Server Assembly
 - [x] T031 McpConstraintServer class with tool registration in backend/src/ConstraintSolver.McpServer/McpConstraintServer.cs
 - [x] T032 Program.cs entry point with MCP server setup in backend/src/ConstraintSolver.McpServer/Program.cs
-- [ ] T033 Dependency injection configuration for services in McpConstraintServer.cs
-- [ ] T034 Error handling and logging middleware configuration in McpConstraintServer.cs
+- [x] T033 Dependency injection configuration for services in McpServer.cs
+- [x] T034 Error handling and logging middleware configuration in McpServer.cs
 
 ## Phase 3.5: Polish & Validation
 
 ### Unit Tests
-- [ ] T035 [P] Unit tests for Variable model validation in backend/tests/ConstraintSolver.Tests/Models/VariableTests.cs
-- [ ] T036 [P] Unit tests for Constraint model validation in backend/tests/ConstraintSolver.Tests/Models/ConstraintTests.cs
-- [ ] T037 [P] Unit tests for Problem state management in backend/tests/ConstraintSolver.Tests/Models/ProblemTests.cs
-- [ ] T038 [P] Unit tests for OrToolsSolver constraint mapping in backend/tests/ConstraintSolver.Tests/Services/OrToolsSolverTests.cs
-- [ ] T039 [P] Unit tests for SessionManager concurrency in backend/tests/ConstraintSolver.Tests/Services/SessionManagerTests.cs
+- [x] T035 [P] Unit tests for Variable model validation in backend/tests/ConstraintSolver.Tests/Models/VariableTests.cs
+- [x] T036 [P] Unit tests for Constraint model validation in backend/tests/ConstraintSolver.Tests/Models/ConstraintTests.cs
+- [x] T037 [P] Unit tests for Problem state management in backend/tests/ConstraintSolver.Tests/Models/ProblemTests.cs
+- [x] T038 [P] Unit tests for OrToolsSolver constraint mapping in backend/tests/ConstraintSolver.Tests/Services/OrToolsSolverTests.cs
+- [x] T039 [P] Unit tests for SessionManager concurrency in backend/tests/ConstraintSolver.Tests/Services/SessionManagerTests.cs
 
 ### Performance & Documentation
-- [ ] T040 [P] Performance validation for 100+ variable problems (1-minute timeout compliance)
-- [ ] T041 [P] Update README.md with installation and usage instructions
-- [ ] T042 [P] Add inline XML documentation to all public APIs
+- [x] T040 [P] Performance validation for 100+ variable problems (1-minute timeout compliance)
+- [x] T041 [P] Update README.md with installation and usage instructions
+- [x] T042 [P] Add inline XML documentation to all public APIs
 - [ ] T043 Manual testing using quickstart examples to validate end-to-end functionality
 
 ## Dependencies
